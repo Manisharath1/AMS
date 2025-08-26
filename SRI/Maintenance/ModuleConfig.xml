@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppData>
+  <Module>
+    <id>1014</id>
+    <name>ASSET ENTRY</name>
+    <vhrAlias>ASE</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1015</id>
+    <name>ASSET ALLOCATION</name>
+    <vhrAlias>ISU</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1016</id>
+    <name>DAMAGE ENTRY</name>
+    <vhrAlias>DMG</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1017</id>
+    <name>STOCKLESS</name>
+    <vhrAlias>SLS</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1018</id>
+    <name>AMC</name>
+    <vhrAlias>AMC</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1032</id>
+    <name>Complain</name>
+    <vhrAlias>RQ</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1039</id>
+    <name>CallForService</name>
+    <vhrAlias>SL</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1040</id>
+    <name>VendorVisit</name>
+    <vhrAlias>VV</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1041</id>
+    <name>Indent</name>
+    <vhrAlias>IND</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1042</id>
+    <name>Order</name>
+    <vhrAlias>ORD</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1043</id>
+    <name>OrderReceive</name>
+    <vhrAlias>ORC</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1044</id>
+    <name>OrderPayment</name>
+    <vhrAlias>PMD</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+</AppData>

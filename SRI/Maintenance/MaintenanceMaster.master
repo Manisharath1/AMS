@@ -1,0 +1,342 @@
+﻿<%@ master language="C#" autoeventwireup="true" inherits="Maintenance_MaintenanceMaster, App_Web_dwao8c0s" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="asp" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title>Asset Management System</title>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+     <meta http-equiv="X-UA-Compatible" content="FF=3,4;OtherUA=4"  />
+    <meta http-equiv="X-UA-Compatible" content="IE=7,8,9,10"  />
+      <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+     <link href="MaintenanceStyle.css" rel="stylesheet" type="text/css" />
+      <script type="text/javascript" src="../js/amsJS.js"></script>
+       <script type="text/javascript" src="../js/jquery.min.js"></script>
+       
+<script type="text/javascript" language="javascript">
+    function divheight() {
+       
+        if (window.screen.height == 1024)
+            document.getElementById('bodyM').style.height = "669px";
+        else if (window.screen.height == 960)
+            document.getElementById('bodyM').style.height = "605px";
+        else if (window.screen.height == 864)
+            document.getElementById('bodyM').style.height = "509px";
+        else if (window.screen.height == 768)
+            document.getElementById('bodyM').style.height = "413px";
+        else if (window.screen.height == 600)
+            document.getElementById('bodyM').style.height = "300px";
+        else
+            document.getElementById('bodyM').style.height = "413px";
+    }
+     </script>
+     
+      <script type="text/javascript">
+         PingAspToKeepSession();
+         function PingAspToKeepSession() {
+              var url = "../KeppSession.aspx";
+              var httpOb = window.XMLHttpRequest ? new XMLHttpRequest() : new ActiveXObject('Microsoft.XMLHTTP');
+              httpOb.open("POST", url, true);
+              httpOb.send("");
+              window.setTimeout("PingAspToKeepSession();", 60000); // every 60 seconds
+
+             } 
+</script>
+ <style type="text/css">
+            .username 
+            {
+            	
+                width:250px;
+                padding: 3px;
+                text-align: right;
+                position: relative;
+                display: inline-block;
+                 float:right;
+            }
+
+            #box1 
+            {
+            	margin-top:5px;
+            	margin-right:6px;
+            	 float:right;
+            	 width: 230px;
+            	  height:100px;
+                background-color:#B2BCE1;
+                display: none;
+              
+                position:relative;
+                color:Black;
+                float:right;
+               
+            }
+ .arro:after, .arro:before {
+	bottom: 100%;
+	left: 95%;
+	border: solid transparent;
+	content: " ";
+	height: 0;
+	width: 0;
+	position: absolute;
+}
+
+.arro:after {
+
+	border-bottom-color: #B2BCE1;
+	border-width: 10px;
+	margin-left: -10px;
+}
+.arro:before {
+
+	border-bottom-color: #c2e1f5;
+	border-width: 9px;
+	margin-left: -9px;
+}
+#ctl00_Panel1{ vertical-align:bottom; margin-bottom:5px; margin-top:200px;}
+
+        </style>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+  
+</head>
+<body onload="divheight()">
+    <form id="form1" runat="server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server">
+    </asp:ScriptManager>
+      <center>
+    <div id="main">
+    <div id="header">
+   <div id="headerL">
+   <div id="title" style="background:left url(../images/logo.png) no-repeat;">&nbsp;
+
+</div>
+
+</div>
+<div id="headerR">
+<div style=" font-size:18px; color:Maroon; font-weight:bold;">&nbsp;
+[&nbsp;<asp:Label ID="lnkYear" runat="server" Font-Size="12px" ForeColor="Orange">2013-2014</asp:Label>&nbsp;]
+  </div>
+
+  <div class="username" >
+                  <a onmouseover="showMenu();"  style=" margin-right:10px; 
+    cursor:default; font-size:12px; font-family:MS Sans Serif;">
+    <asp:Label ID="lblloginname" runat="server" Text="user" >
+    </asp:Label>&nbsp;&nbsp;<img src="image/arrow.png" /></a>
+                </div>
+                  <div id="box1" class="arro" onmouseover="showMenu();" onmouseout="hideMenu();" style=" z-index:1;">
+                        <table cellpadding="0" cellspacing="0" 
+    style=" width:100%; font-family:MS Sans Serif; font-size:11px;">
+      <tr valign="top">
+    <td style=" padding-top:10px; width:30%; height:50px;" align="center">
+        <asp:ImageButton ID="btnuserimage" runat="server" ImageUrl="~/images/profile/noimg.jpeg" Height="50px" Width="50px" /></td>
+    <td style="padding-top:10px; width:70%;height:50px;" align="left">
+        <asp:Label ID="lblusername" runat="server" Text="" Font-Bold="true" ForeColor="Black"></asp:Label>
+        <br /> <br />
+         <asp:LinkButton ID="lnkchangePWD" runat="server"
+         PostBackUrl="~/Maintenance/ChangePassword.aspx" Font-Size="11px" ForeColor="#282FC3" 
+         Font-Underline="false">Change Password</asp:LinkButton>
+    </td>
+    </tr>
+    <tr><td colspan="2"><hr /></td></tr>
+    <tr>
+    <td style=" text-decoration:none; padding-left:10px; width:30%; height:30px;" align="center">
+    <asp:LoginView ID="LoginView1" runat="server">
+                        <LoggedInTemplate>
+
+                            <asp:LoginStatus ID="LoginStatus2" runat="server" Font-Names="Arial" 
+                                Font-Size="12px" ForeColor="White" 
+                                BorderColor="GrayText" BorderStyle="Ridge" BorderWidth="1px"
+                              Width="60px" Height="17px"
+                                LogoutAction="Redirect" Font-Underline="false"
+                                LogoutPageUrl="~/logout.aspx" />&nbsp;&nbsp;
+                        </LoggedInTemplate>
+                        <AnonymousTemplate>
+                           &nbsp;&nbsp; <asp:LoginStatus ID="LoginStatus1" runat="server" Font-Names="Arial" 
+                                Font-Size="11px" ForeColor="White" />&nbsp;&nbsp;
+                        </AnonymousTemplate>
+                    </asp:LoginView>
+                     </td>
+    <td style=" width:70%; height:30px;" align="center">
+   
+    </td>
+    </tr>
+    </table>
+                    </div>
+            
+</div>
+<div class="clear"></div>
+ <div id="menu">
+   <div id="menuL">
+      <asp:ContentPlaceHolder id="ActionMenuL" runat="server">
+        
+        </asp:ContentPlaceHolder>
+       
+       </div>
+       <div id="menuM">
+        <asp:ContentPlaceHolder id="ActionMenuM" runat="server">
+        
+        </asp:ContentPlaceHolder>
+       </div>
+   <div id="menuR" style="z-index:2;">
+ <asp:ContentPlaceHolder id="ActionMenuR" runat="server">
+        
+        </asp:ContentPlaceHolder>
+   </div>
+   <div class="clear"></div>
+    </div>
+    </div>
+
+   
+      <div id="PageBody">
+    <div id="bodyL">
+   <%-- <div style=" float:left; padding-left:20px; padding-top:5px;">
+        <asp:ImageButton ID="btnSend" 
+        ImageUrl="~/layout/btnsend2.png" runat="server" 
+         onclick="btnSend_Click"/>
+   
+    </div>--%>
+    
+       
+  <asp:Accordion  ID="Accordion1" runat="server" SelectedIndex="0" CssClass="accordion" HeaderCssClass="accordionHeader" HeaderSelectedCssClass="accordionHeaderSelected" ContentCssClass="accordionContent" RequireOpenedPane="False">
+        <Panes>
+         <asp:AccordionPane runat="server" ID="acd1">
+         <Header><u>User Tool</u></Header>
+         <Content>
+           <ul class="nav"> 
+            <li class="firstlink"><a href="MyAssets.aspx">My Asset</a></li>
+            <li ><a href="ComplainSend.aspx">Register Complaint</a></li>
+         <li><a href="ComplainStatus.aspx">Complaint Status</a></li>
+           <li><a href="UserComplainList.aspx">Complaint Register</a></li> 
+          
+          
+          
+          </ul>
+         </Content>
+         </asp:AccordionPane>
+          <asp:AccordionPane runat="server" ID="acd2">
+        <Header><u>Masters</u></Header>
+        <Content>
+        <ul class="nav">
+          
+          <li class="firstlink"><a href="../mgr/AssetGroup.aspx">Asset Group Master</a></li>
+          <li><a href="../mgr/Asset.aspx">Asset Master</a></li>
+         
+          <li><a href="../mgr/Department.aspx">Department Master</a></li>
+          <li><a href="../mgr/Cabin.aspx">Cabin Master</a></li>
+          <li><a href="../mgr/FinancialYear.aspx">Financial Year Master</a></li>
+          <li><a href="../mgr/Depreciation.aspx">Depreciation Master</a></li>
+           <li><a href="../mgr/Module.aspx">Module Master</a></li>
+         
+          <li><a href="../mgr/UserType.aspx">User Type Master</a></li>
+          <li><a href="../mgr/User.aspx">User Master</a></li>
+           
+            <li><a href="../mgr/DeptAndAssetConfig.aspx">Dept-Asset Config</a></li>
+        <li><a href="../mgr/ServiceProvider.aspx">Service Provider</a></li>
+        <li><a href="../mgr/CurrencyMaster.aspx">Currency Master</a></li> 
+          
+        </ul>
+        </Content>
+        </asp:AccordionPane>
+          <asp:AccordionPane runat="server" ID="acd3">
+         <Header><u> Management</u></Header>
+        <content>
+           <ul class="nav">  
+         <li class="firstlink"><a href="../mgr/assetentry.aspx">Asset Entry</a></li>
+          <li><a href="../mgr/multiallocation.aspx">Multi Allocation</a></li>
+          <li><a href="../mgr/damageentry.aspx">Damage Entry</a></li>
+          <li><a href="../mgr/stockless.aspx">Stock Less</a></li>
+         <li><a href="../mgr/assetstatus.aspx">Status Review</a></li>
+          <li><a href="../mgr/quicksearch.aspx">Quick Search</a></li>
+          </ul>
+         </content>
+         </asp:AccordionPane>
+         <asp:AccordionPane runat="server" ID="acd4">
+         <Header><u>AMC</u></Header>
+         <Content>
+           <ul class="nav">   
+             <li class="firstlink"><a href="AMC.aspx">Contract Entry</a></li>
+             <li><a href="ContractRenew.aspx">Contract Renew</a></li>
+            <li><a href="ContractRegister.aspx">Contract Register</a></li>
+          <li><a href="AssetsInAMC.aspx">Assets In AMC</a></li>
+          <li><a href="ExspiredAMC.aspx">Expired AMC</a></li> 
+             
+          </ul>
+         </Content>
+         </asp:AccordionPane>
+           <asp:AccordionPane runat="server" ID="acd5">
+         <Header><u>Service</u></Header>
+         <Content>
+           <ul class="nav"> 
+            <li class="firstlink"><a href="ServiceHome.aspx">Service Hub</a></li>
+            <li ><a href="RepairReport.aspx?rq=0">JIE Verification</a></li>
+            <li><a href="Verification.aspx?rq=0">EMC Verification</a></li>
+            <li><a href="CallforService.aspx?rq=0&res=0">Call to SP</a></li>
+             <li><a href="VendorVisit.aspx?rq=0&res=0">SP Visited</a></li> 
+            <li><a href="IndentForm.aspx?rq=0">Indent</a></li>
+             <li><a href="Order.aspx?rq=0">Order</a></li>
+             <li><a href="OrderReceive.aspx?rq=0">Order Receive</a></li>
+             <li><a href="Payment.aspx?rq=0">Payment of Spare</a></li>
+           <li><a href="IssueClose.aspx?rq=0">Complaint Closed</a></li>
+             <li><a href="ComplainHub.aspx">Quick Search</a></li>
+              <li><a href="ComplainRegister.aspx">Complaint Register</a></li> 
+             <li><a href="ComplainHistory.aspx">Complaint History</a></li> 
+             <li><a href="Setting.aspx">Setting</a></li> 
+          </ul>
+         </Content>
+         </asp:AccordionPane>
+         
+          
+          <asp:AccordionPane runat="server" ID="acd6">
+         <Header><u>Reports</u></Header>
+         <Content>
+           <ul class="nav"> 
+          <li class="firstlink"><a href="../mgr/StockRegister.aspx">Stock Register</a></li>
+          <li><a href="../mgr/AssetRegister.aspx">Asset Register</a></li>
+          <li><a href="../mgr/AssetOnDepreciation.aspx">Asset on Depreciation</a></li>
+          <li><a href="../mgr/AssetOverDepreciation.aspx">Asset over Depreciation</a></li>
+          <li><a href="../mgr/StockVarification.aspx">Stock Verification</a></li>
+           <li><a href="../mgr/Asset_Register.aspx">Fixed Asset Register</a></li>
+            <li><a href="../mgr/ItemSearch.aspx">Item Search</a></li>
+            <li><a href="../mgr/PurchaseRegister.aspx">Purchase Register</a></li>   
+          </ul>
+         </Content>
+         </asp:AccordionPane>
+        <asp:AccordionPane runat="server" ID="acd7">
+         <Header><u>Admin Tool</u></Header>
+     <content>
+           <ul class="nav">
+           <li class="firstlink"><a href="../mgr/authentication.aspx">Authentication</a></li>
+          <li ><a href="../mgr/userauthentication.aspx">User Authentication</a></li>
+         <li><a href="../mgr/transactionlog.aspx">Transaction Log</a></li>
+          <li><a href="../mgr/backupmanager.aspx">Data Backup</a></li>
+          </ul>
+         </content>
+         </asp:AccordionPane>
+     
+      
+         
+        </Panes>
+        </asp:Accordion>
+    </div>
+     <div id="bodyM"></div>
+    <div id="bodyR">
+ <asp:ContentPlaceHolder id="RightPart" runat="server">
+        
+        </asp:ContentPlaceHolder>
+      
+    </div>
+    <div class="clear"></div>
+    </div>
+    
+    <div id="footer">
+    <div id="ftrhr"><hr /></div>
+<div id="ftrcontain">A Product of &nbsp; <a href="http://sagacityinfotech.co.in" target="_blank">
+            Sagacity Infotech Pvt Ltd .</a></div>
+</div>
+    </div>
+    </center>
+    <div>
+    </div>
+    </form>
+</body>
+</html>

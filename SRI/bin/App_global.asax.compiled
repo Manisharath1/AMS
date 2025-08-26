@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<preserve resultType="8" virtualPath="/ILS_AMS/global.asax" hash="ffffffffef7747a5" filehash="2e03f72b1ae7" flags="150000" assembly="App_global.asax" type="ASP.global_asax">
+    <filedeps>
+        <filedep name="/ILS_AMS/global.asax" />
+    </filedeps>
+</preserve>

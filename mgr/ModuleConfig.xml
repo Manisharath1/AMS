@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppData>
+  <Module>
+    <id>1014</id>
+    <name>ASSET ENTRY</name>
+    <vhrAlias>ASE</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1015</id>
+    <name>MULTI ALLOCATION</name>
+    <vhrAlias>ISU</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1016</id>
+    <name>DAMAGE ENTRY</name>
+    <vhrAlias>DMG</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1017</id>
+    <name>STOCKLESS</name>
+    <vhrAlias>SLS</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1018</id>
+    <name>AMC</name>
+    <vhrAlias>AMC</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1035</id>
+    <name>SERVICE</name>
+    <vhrAlias>#RQ</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+  <Module>
+    <id>1036</id>
+    <name>MULTI ALOCATION</name>
+    <vhrAlias>MLI</vhrAlias>
+    <accessType>GENERAL</accessType>
+  </Module>
+</AppData>

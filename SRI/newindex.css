@@ -1,0 +1,122 @@
+﻿html,body
+{
+	 margin:0 auto;
+    padding:0;
+	width:1020px;
+
+	font-family:Arial; 
+		font-size:15px;
+		min-height:100%;
+}
+.clear{clear:both;}
+a{ text-decoration:none;}
+a:hover {text-decoration:underline;}
+p{ text-align:left; font-family:Arial; font-size:11px; color:Maroon;}
+span{ font-family:Arial; font-size:12px; font-weight:bold; color:Gray; text-align:left;}
+#mainDiv
+{
+	width:1000px;
+	 padding:90px 0;
+   position:absolute; top:0; bottom:0;
+
+}
+#header
+{
+	width:1000px;
+	height:90px;
+	padding:0;
+	margin-top:-90px;
+}
+#headerL {width:500px;height:70px; float:left; margin-top:5px;}
+
+#headerL #title{ width:500px; float:left; height:70px;
+                 background:left url(images/logo.png) no-repeat;
+                  }
+                   
+#headerR {width:300px;height:70px; padding-left:120px;
+          float:left; padding-top:10px; text-align:right;}
+
+#headerR #Rtitle{ width:300px; float:left; height:70px; 
+                background:right url(layout/rightlogo.png) no-repeat;
+                  }
+#pagebody{ width:1000px;padding:0;
+            min-height:100%;
+            background: url(layout/ts6.png) no-repeat;
+             background-position:100px 200px;
+                 
+                  }
+#pagebody #bodypart1{ width:1000px; margin:0; padding:0; height:495px;
+                 background:top left url(layout/bnr1.png) no-repeat;
+                  }
+#pagebody #bodypart1 #asset{ width:1000px; margin-top:20px; padding:0; float:right;
+                 background:top right url(layout/sub-bnr1.png) no-repeat;
+                  }
+#pagebody #bodypart1 #asset #tab{ width:760px; margin-left:100px; 
+             margin-top:165px; float:left;
+             
+                  }
+  #pagebody #bodypart1 #asset #tab #tblLog{background:top left url(layout/usrlog3.png) no-repeat;}
+#pagebody #bodypart1 #asset #tab a span{font-family:Arial; padding-top:5px;
+                  font-size:12px; font-weight:bold; 
+                  color:#514E4E; text-align:left;}
+ #pagebody #bodypart1 #asset #tab a p{font-family:Arial; padding:0; margin:0;
+                  font-size:11px; text-align:justify; 
+                  color:Maroon; text-align:left;}
+#pagebody #bodypart1 #asset div #amc{font-family:Arial; padding-left:150px;
+                  font-size:12px; width:600px; float:left;
+                  color:#000; text-align:left;}
+#contain{ width:1000px;padding:0;
+            min-height:100%;
+                 
+                  }
+
+#contain #Mnglogin{background:center url(layout/mnglog.png) no-repeat;
+                 width:600px; height:300px;
+                  padding-top:200px; padding-right:170px; color:White; font-size:11px;}
+#contain #Mntlogin{background:center url(layout/log4.png) no-repeat;
+                 width:600px; height:300px;
+                  padding-top:230px; padding-right:120px; 
+                  color:Black; font-size:11px;}
+#contain #Assetlogin{background:center url(layout/log5.png) no-repeat;
+                 width:600px; height:300px;
+                  padding-top:230px; padding-right:200px; color:White; font-size:11px;}
+#contain #Newlogin{background:center url(layout/log8.png) no-repeat;
+                 width:600px; height:300px;
+                  padding-top:110px; padding-right:150px; 
+                  color:Black; font-size:11px;}  
+#contain #NewMngLogin{background:center url(layout/log10.png) no-repeat;
+                 width:600px; height:300px;
+                  padding-top:110px; padding-right:150px; 
+                  color:Black; font-size:11px;} 
+  #contain #LoginConsole{background:center url(layout/newlogin2.png) no-repeat;
+                 width:600px; height:400px; margin:0; padding:0;
+                
+                  color:Black; font-size:11px;} 
+  #contain #LoginConsole #tbl1{ margin-left:100px; padding-top:110px;}                 
+    #contain #LoginConsole #tbl2{ height:30px; width:95%; 
+                                  margin-left:10px; padding-top:80px; padding-right:10px;}    
+    #contain #LoginConsole #tbl3{ height:20px; width:95%; 
+                                   padding-top:5px; padding-right:5px;}               
+                
+                                     
+ #contain #forgotPwd{
+                 width:600px; height:300px; 
+                  padding-top:150px; padding-right:170px; color:Black; font-size:11px;}
+
+#footer { width:1000px;float:left; 
+       margin-bottom:-90px; height:90px;}
+#footer a{text-decoration:none;color:#fff; font-weight:bold;}
+#ftrcontain { vertical-align:bottom; width:100%;float:left;padding-top:5px;
+              font-weight:bold;
+              color:#fff; font-family:Arial; font-size:11px; height:54px;
+               text-decoration:none;text-align:center;background-color:#406095;
+             
+              }
+#footer a:hover {text-decoration:underline;}
+
+#logoutbody{ width:1000px;padding:0;
+             min-height:100%;
+                 
+                  }
+ #Dftrhr{ margin-bottom:3px;background-color:#514E4E;height:5px; margin-top:28px;}
+#ftrhr{ margin-bottom:3px;background-color:#514E4E;height:5px; margin-top:23px;}
